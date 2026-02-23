@@ -1,0 +1,26 @@
+{
+  "name": "lenda-brc20-lending",
+  "version": "1.0.0",
+  "description": "Non-custodial BRC-20 lending platform on Bitcoin with USDC loans on Arbitrum",
+  "private": true,
+  "workspaces": [
+    "packages/backend",
+    "packages/auditor"
+  ],
+  "scripts": {
+    "install:all": "yarn install",
+    "backend:dev": "yarn workspace @lenda/backend dev",
+    "backend:build": "yarn workspace @lenda/backend build",
+    "backend:start": "yarn workspace @lenda/backend start",
+    "auditor:dev": "yarn workspace @lenda/auditor dev",
+    "auditor:build": "yarn workspace @lenda/auditor build",
+    "auditor:start": "yarn workspace @lenda/auditor start",
+    "test": "yarn workspace @lenda/backend test && yarn workspace @lenda/auditor test",
+    "test:backend": "yarn workspace @lenda/backend test",
+    "test:auditor": "yarn workspace @lenda/auditor test"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "yarn": ">=1.22.0"
+  }
+}
